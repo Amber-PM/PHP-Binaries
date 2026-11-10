@@ -978,7 +978,6 @@ function build_openssl {
 		--prefix="$INSTALL_DIR" \
 		--openssldir="$INSTALL_DIR" \
 		--libdir="$INSTALL_DIR/lib" \
-		no-asm \
 		no-hw \
 		$EXTRA_FLAGS >> "$DIR/install.log" 2>&1
 
